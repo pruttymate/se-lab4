@@ -1,0 +1,4 @@
+SUCCESS # creates ship
+SUCCESS # fires first torpedo
+SUCCESS 
+FAIL # can't fire any more because no shots are left
